@@ -22,4 +22,6 @@ public class Expense extends BaseModel {
 
     @OneToMany
     private List<UserExpense> userExpenses;
+
+    //New expense type is added
 }
