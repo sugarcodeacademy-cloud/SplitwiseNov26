@@ -25,4 +25,6 @@ public class Group extends BaseModel{
     @OneToMany
     private List<Expense>  expenses;
 
+    //These are my latest changes for the basemodel 
+
 }
